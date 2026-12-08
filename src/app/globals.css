@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Paleta Tailored Charcoal, Warm Parchment & Bordeaux — DESIGN.md, Seção 4 */
+@theme inline {
+  --color-parchment: #f5f2ec;
+  --color-linen: #fcfbf8;
+  --color-taupe: #eae4da;
+  --color-line: #e2ddd3;
+  --color-charcoal: #1b1c1e;
+  --color-slate: #25272a;
+  --color-footer: #141517;
+  --color-bordeaux: #72262e;
+  --color-bordeaux-deep: #5b1d24;
+  --color-gold: #b89762;
+  --color-gold-light: #cca972;
+  --color-ink: #3c3a38;
+  --color-muted: #6c6862;
+  --color-on-dark-body: #d0ccc4;
+  --color-on-dark-muted: #97928a;
+
+  --font-serif: var(--font-libre-baskerville), Georgia, serif;
+  --font-sans: var(--font-work-sans), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+/* Acessibilidade: parágrafos e itens sempre com tracking normal e leitura confortável */
+p,
+li {
+  letter-spacing: normal;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-bordeaux);
+  color: var(--color-linen);
+}
